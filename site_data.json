@@ -1,0 +1,166 @@
+{
+  "tagline": "Capturing timeless moments across Hamburg with precision",
+  "hero_headline": "Professional Photography That Tells Your Unique Story",
+  "hero_subtext": "As a dedicated photographer based in Hamburg, I bring your vision to life through striking imagery and expert lighting. Book your session today and experience cinematic visual storytelling tailored specifically to you.",
+  "about_headline": "Why Hamburg Clients Choose Timo Sommer",
+  "about_text": "With years of dedicated experience behind the lens, I combine technical mastery with a creative eye to deliver breathtaking visual results. Every shoot is approached with personalized care, ensuring your authentic personality or brand shines through. Based in the heart of Hamburg, I am proud to be the trusted photography partner for local families, professionals, and brands.",
+  "stats": [
+    {
+      "value": "10+",
+      "label": "Years Experience"
+    },
+    {
+      "value": "500+",
+      "label": "Happy Clients"
+    },
+    {
+      "value": "4.9\u2605",
+      "label": "Verified Rating"
+    }
+  ],
+  "estimator_title": "Interactive Photography Project Estimator",
+  "estimator_base_price": 150,
+  "estimator_unit_label": "Project Scope / Hours (1\u201310)",
+  "estimator_addons": [
+    {
+      "label": "Priority Same-Day Editing & Delivery",
+      "price": 75
+    },
+    {
+      "label": "Extended Commercial Licensing Rights",
+      "price": 120
+    },
+    {
+      "label": "On-Location Styling & Setup",
+      "price": 60
+    }
+  ],
+  "services": [
+    {
+      "title": "Portrait Photography",
+      "category": "Core",
+      "price": "$149",
+      "description": "Professional individual or family portraits captured in stunning natural or studio lighting. Receive a curated gallery of professionally edited, high-resolution digital keepsakes."
+    },
+    {
+      "title": "Commercial & Brand Shoot",
+      "category": "Core",
+      "price": "$299",
+      "description": "Elevate your business presence with dynamic corporate headshots and product photography. Designed to make your brand stand out in the competitive Hamburg market."
+    },
+    {
+      "title": "Event Coverage",
+      "category": "Premium",
+      "price": "$499",
+      "description": "Comprehensive documentation of corporate events, weddings, or private celebrations from start to finish. I capture candid moments and key milestones with artistic precision."
+    },
+    {
+      "title": "Custom Photography Consultation",
+      "category": "Consultation",
+      "price": "Free Quote",
+      "description": "Discuss your unique creative project, concept ideas, and logistical requirements in detail. We will design a bespoke photography package tailored perfectly to your budget."
+    }
+  ],
+  "portfolio": [
+    {
+      "title": "Urban Portraits",
+      "category": "Residential",
+      "image": "https://pixabay.com/get/g84180be0bed0a11ec0d4cfb0b80c742c0ca02396d1988cc4c756223bf101df49709db5860833e6501bb42fb47495f276137a9c55adc6975613ec549c949722f4_1280.jpg"
+    },
+    {
+      "title": "Corporate Identity",
+      "category": "Commercial",
+      "image": "https://pixabay.com/get/g1b476538e50563e3cae2479b8abbe561769ce30bc3e934db0af2e1145165f675b801b64bdd57a87a80bfd2e5ad6a55f8e871362211fb5bf46033db118a9432c3_1280.jpg"
+    },
+    {
+      "title": "Architectural Harmony",
+      "category": "Featured",
+      "image": "https://pixabay.com/get/g5bdd12e66490f1a58855575c05ac0e34ac2c49ded2d5eb94d12f252486666652126ddcd0f6720ee74be74530415dcc15edc67bb2a50da64abe504123ecbf4d3c_1280.jpg"
+    },
+    {
+      "title": "Editorial Series",
+      "category": "Custom",
+      "image": "https://pixabay.com/get/ged05dfb4385ac41f82b407cd84467f5cb45d9996e2b04775950ea8aecdbe897342d00180fc78c4b878fceac1013edda188f230e2a933067ac25cb54a82c68631_1280.jpg"
+    }
+  ],
+  "blogs": [
+    {
+      "title": "Mastering Natural Light in Hamburg",
+      "date": "Dec 2026",
+      "read_time": "4 min read",
+      "image": "https://pixabay.com/get/g84180be0bed0a11ec0d4cfb0b80c742c0ca02396d1988cc4c756223bf101df49709db5860833e6501bb42fb47495f276137a9c55adc6975613ec549c949722f4_1280.jpg",
+      "summary": "Discover how to utilize overcast skies and urban reflections for stunning portrait photography.",
+      "body": "Hamburg offers a unique palette of moody skies, historic brick architecture, and vibrant waterfronts that challenge and inspire photographers. Learning how to read ambient light changes throughout the day is key to achieving professional depth in your imagery. By positioning your subjects to capture soft directional light, you immediately elevate the emotional resonance of every shot.\n\nGolden hour near the harbor brings out warm tones that contrast beautifully against the cool northern German atmosphere. Experimenting with open shade around historic buildings prevents harsh shadows and flatters your subjects effortlessly. Ultimately, embracing the local weather rather than fighting it unlocks authentic photographic results.\n\nPractice patience when shooting outdoors in northern climates, as clouds can diffuse sunlight into the ultimate natural softbox. Pairing these environmental conditions with a wide aperture lens creates breathtaking separation between your subject and the urban backdrop. Keep your camera ready, because Hamburg's most magical light often lasts only a few fleeting moments."
+    },
+    {
+      "title": "Top 5 Tips for Corporate Headshots",
+      "date": "Nov 2026",
+      "read_time": "5 min read",
+      "image": "https://pixabay.com/get/g1b476538e50563e3cae2479b8abbe561769ce30bc3e934db0af2e1145165f675b801b64bdd57a87a80bfd2e5ad6a55f8e871362211fb5bf46033db118a9432c3_1280.jpg",
+      "summary": "Prepare your team for a professional photoshoot that builds instant trust with clients.",
+      "body": "Your corporate headshot is often the first impression potential clients have of your business in the digital landscape. Selecting attire that aligns with your brand identity while keeping patterns subtle ensures the focus remains entirely on your expression. Wardrobe choices should feel authentic to your daily professional life rather than overly formal or uncomfortable.\n\nBody language speaks volumes in portraiture, which is why relaxing your shoulders and leaning slightly toward the camera projects approachable confidence. A genuine smile or engaged gaze builds immediate rapport across LinkedIn, company websites, and marketing collateral. Professional guidance during the shoot helps eliminate awkward stiffness and brings out natural charisma.\n\nLighting and framing choices further reinforce your corporate values, whether you prefer bright, modern minimalism or moody, dramatic expertise. Investing in high-quality headshots communicates attention to detail and a commitment to excellence. Schedule your team updates every few years to keep your digital storefront looking fresh and accurate."
+    },
+    {
+      "title": "Preparing Your Brand for a Commercial Shoot",
+      "date": "Oct 2026",
+      "read_time": "3 min read",
+      "image": "https://pixabay.com/get/g5bdd12e66490f1a58855575c05ac0e34ac2c49ded2d5eb94d12f252486666652126ddcd0f6720ee74be74530415dcc15edc67bb2a50da64abe504123ecbf4d3c_1280.jpg",
+      "summary": "Streamline your commercial photography session with these essential pre-production steps.",
+      "body": "Successful commercial photography relies heavily on thorough pre-production planning and clear creative alignment. Establishing a detailed shot list ensures every key product feature, team member, and workspace highlight gets captured efficiently. Collaborating on a mood board ahead of time guarantees both client and photographer share the exact same aesthetic vision.\n\nDecluttering shooting locations and polishing products beforehand saves valuable time on set and reduces costly post-production editing hours. Small details like dust particles, stray cables, or wrinkled fabrics become glaringly obvious under high-resolution studio lighting. Taking time to prep your physical environment pays massive dividends in the final visual output.\n\nMaintain open communication with your photographer throughout the execution phase to make real-time adjustments as inspiration strikes. Trusting the creative process allows unexpected, candid moments of brand storytelling to naturally unfold. Prepare to launch your new visual assets across web and social platforms for maximum market impact."
+    }
+  ],
+  "careers": [
+    {
+      "role": "Lead Photography Assistant",
+      "type": "Full-Time",
+      "location": "Hamburg",
+      "pay": "Competitive",
+      "summary": "Assist on major commercial and portrait shoots while managing studio lighting and equipment."
+    },
+    {
+      "role": "Client & Studio Coordinator",
+      "type": "Full-Time",
+      "location": "Hamburg",
+      "pay": "Competitive",
+      "summary": "Manage client bookings, scheduling, and pre-production workflows for a bustling studio."
+    }
+  ],
+  "testimonials": [
+    {
+      "author": "Sarah M.",
+      "role": "Homeowner",
+      "quote": "Timo captured our family portraits with incredible patience and artistic flair. The final edited gallery exceeded every single expectation we had."
+    },
+    {
+      "author": "David K.",
+      "role": "Business Owner",
+      "quote": "Our company branding shoot in Hamburg was seamless from start to finish. Timo's professional eye instantly elevated our online corporate presence."
+    },
+    {
+      "author": "Elena R.",
+      "role": "Property Manager",
+      "quote": "Absolute perfection! The architectural photos Timo delivered made our latest project look straight out of an interior design magazine."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you provide upfront written estimates?",
+      "a": "Yes, clear transparent pricing before any work begins."
+    },
+    {
+      "q": "Are you licensed and insured in Hamburg?",
+      "a": "Fully licensed, bonded, and insured."
+    },
+    {
+      "q": "How fast can we get started?",
+      "a": "Most appointments are scheduled within 24\u201348 hours."
+    }
+  ],
+  "business_name": "Timo Sommer",
+  "category": "Photographer",
+  "phone": "+1 (555) 010-2400",
+  "email": "workwithtimo@gmail.com",
+  "address": "Hamburg, Germany",
+  "hero_image": "https://pixabay.com/get/g11579e0c6833250df7d83196108704ba3249060c5bf6358d7bb4e069ac7de5c056369ced82258b3fcf3360c572d8d160d90d8ad497585d655d1c5eb20531fe1b_1280.jpg",
+  "about_image": "https://pixabay.com/get/gdb2b6c459bf7b0aeaae7476cb71ec325f03bceac8c3c48b3f1bfb2496de503937869af787ad085d30cedcd6e073f6153af9ba34c0fb43a8705a7e0e44bba66f3_1280.jpg"
+}
